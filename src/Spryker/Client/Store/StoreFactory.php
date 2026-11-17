@@ -18,6 +18,7 @@ use Spryker\Shared\Store\Reader\StoreReader;
 use Spryker\Shared\Store\Reader\StoreReaderInterface;
 
 /**
+ * @SuppressWarnings(PHPMD.BooleanGetMethodName)
  * @method \Spryker\Client\Store\StoreConfig getConfig()
  */
 class StoreFactory extends AbstractFactory
