@@ -94,6 +94,8 @@ class StoreDependencyProvider extends AbstractDependencyProvider
     }
 
     /**
+     * @api
+     *
      * @return array<\Spryker\Client\StoreExtension\Dependency\Plugin\StoreExpanderPluginInterface>
      */
     protected function getStoreExpanderPlugins(): array

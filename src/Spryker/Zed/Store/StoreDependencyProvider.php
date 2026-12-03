@@ -182,6 +182,8 @@ class StoreDependencyProvider extends AbstractBundleDependencyProvider
     }
 
     /**
+     * @api
+     *
      * @return array<\Spryker\Zed\StoreExtension\Dependency\Plugin\StorePreCreateValidationPluginInterface>
      */
     protected function getStorePreCreateValidationPlugins(): array
@@ -190,6 +192,8 @@ class StoreDependencyProvider extends AbstractBundleDependencyProvider
     }
 
     /**
+     * @api
+     *
      * @return array<\Spryker\Zed\StoreExtension\Dependency\Plugin\StorePreUpdateValidationPluginInterface>
      */
     protected function getStorePreUpdateValidationPlugins(): array
@@ -216,6 +220,8 @@ class StoreDependencyProvider extends AbstractBundleDependencyProvider
     }
 
     /**
+     * @api
+     *
      * @return array<\Spryker\Zed\StoreExtension\Dependency\Plugin\StorePostCreatePluginInterface>
      */
     protected function getStorePostCreatePlugins(): array
@@ -224,6 +230,8 @@ class StoreDependencyProvider extends AbstractBundleDependencyProvider
     }
 
     /**
+     * @api
+     *
      * @return array<\Spryker\Zed\StoreExtension\Dependency\Plugin\StorePostUpdatePluginInterface>
      */
     protected function getStorePostUpdatePlugins(): array
@@ -251,6 +259,8 @@ class StoreDependencyProvider extends AbstractBundleDependencyProvider
     }
 
     /**
+     * @api
+     *
      * @return array<\Spryker\Zed\StoreExtension\Dependency\Plugin\StoreCollectionExpanderPluginInterface>
      */
     protected function getStoreCollectionExpanderPlugins(): array
