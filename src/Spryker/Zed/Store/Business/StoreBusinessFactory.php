@@ -13,6 +13,8 @@ use Spryker\Shared\Store\Reader\StoreReader as SharedStoreReader;
 use Spryker\Zed\Kernel\Business\AbstractBusinessFactory;
 use Spryker\Zed\Store\Business\Cache\StoreCache;
 use Spryker\Zed\Store\Business\Cache\StoreCacheInterface;
+use Spryker\Zed\Store\Business\Expander\CurrentStoreConfigurationValueRequestExpander;
+use Spryker\Zed\Store\Business\Expander\CurrentStoreConfigurationValueRequestExpanderInterface;
 use Spryker\Zed\Store\Business\Expander\CurrentStoreReferenceAccessTokenRequestExpander;
 use Spryker\Zed\Store\Business\Expander\CurrentStoreReferenceAccessTokenRequestExpanderInterface;
 use Spryker\Zed\Store\Business\Expander\CurrentStoreReferenceMessageAttributesExpander;
@@ -261,6 +263,13 @@ class StoreBusinessFactory extends AbstractBusinessFactory
         return new CurrentStoreReferenceMessageAttributesExpander(
             $this->createStoreReader(),
             $this->getCurrentStore(),
+        );
+    }
+
+    public function createCurrentStoreConfigurationValueRequestExpander(): CurrentStoreConfigurationValueRequestExpanderInterface
+    {
+        return new CurrentStoreConfigurationValueRequestExpander(
+            $this->getCurrentStoreDefinedFlag() ? $this->getCurrentStore() : null,
         );
     }
 }
